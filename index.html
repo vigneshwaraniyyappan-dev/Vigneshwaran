@@ -360,6 +360,27 @@ nav.scrolled{padding:16px 60px;background:rgba(240,237,230,.94);backdrop-filter:
   .ph-i:nth-child(2){border-right:none}
   .ph-i:nth-child(n+3){border-top:2px solid var(--dark)}
 }
+
+/* PROJECT PAGE EXTRAS (brief, prev/next, shareable links) */
+.po-eyebrow{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.po-btns{display:flex;gap:14px;flex-wrap:wrap}
+.po-vis span{font-family:var(--font-d);font-size:clamp(5rem,12vw,11rem);color:rgba(255,255,255,.05);user-select:none}
+.po-cta{padding:70px 60px;text-align:center;border-top:2px solid var(--dark)}
+.po-cta h2{font-family:var(--font-d);font-size:clamp(2.5rem,6vw,6rem);margin-bottom:14px;line-height:.9;font-weight:400}
+.po-cta h2 span{color:var(--orange)}
+.po-cta p{color:var(--muted);margin-bottom:28px;font-size:.88rem}
+.po-pn{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--dark)}
+.po-pn button{padding:40px 60px;display:flex;flex-direction:column;gap:8px;text-align:left;color:var(--dark);transition:background .3s,color .3s}
+.po-pn button:hover{background:var(--dark);color:var(--cream)}
+.po-pn button+button{border-left:2px solid var(--dark);text-align:right;align-items:flex-end}
+.po-pn small{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.po-pn strong{font-family:var(--font-d);font-size:2.4rem;font-weight:400;letter-spacing:.02em}
+.po-share{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;cursor:none;transition:color .3s}
+.po-share:hover{color:var(--orange)}
+@media(max-width:900px){
+  .po-cta{padding:56px 24px}
+  .po-pn button{padding:28px 24px}.po-pn strong{font-size:1.8rem}
+}
 </style>
 </head>
 <body class="loading">
@@ -575,15 +596,15 @@ nav.scrolled{padding:16px 60px;background:rgba(240,237,230,.94);backdrop-filter:
             <rect x="28" y="32" width="134" height="38" rx="5" fill="rgba(139,26,26,0.45)"/>
             <text x="95" y="56" fill="#c8a96e" font-size="13" font-family="serif" font-weight="bold" text-anchor="middle">SHRED</text>
             <rect x="28" y="78" width="134" height="86" rx="7" fill="rgba(180,40,40,0.22)"/>
-            <text x="40" y="110" fill="rgba(255,255,255,0.45)" font-size="8">NEW DROP</text>
-            <text x="40" y="128" fill="white" font-size="12" font-weight="bold">Streetwear</text>
-            <text x="40" y="144" fill="#ff4500" font-size="12" font-weight="bold">2024</text>
+            <text x="40" y="110" fill="rgba(255,255,255,0.45)" font-size="8">ON CAMPUS</text>
+            <text x="40" y="128" fill="white" font-size="12" font-weight="bold">Borrow · Lend</text>
+            <text x="40" y="144" fill="#ff4500" font-size="12" font-weight="bold">Sell · Find</text>
             <rect x="28" y="172" width="62" height="70" rx="5" fill="rgba(255,255,255,0.05)"/>
             <rect x="98" y="172" width="64" height="70" rx="5" fill="rgba(255,255,255,0.05)"/>
-            <text x="59" y="213" fill="#c8a96e" font-size="9" font-weight="bold" text-anchor="middle">$89</text>
-            <text x="130" y="213" fill="#c8a96e" font-size="9" font-weight="bold" text-anchor="middle">$124</text>
+            <text x="59" y="213" fill="#c8a96e" font-size="9" font-weight="bold" text-anchor="middle">Borrow</text>
+            <text x="130" y="213" fill="#c8a96e" font-size="9" font-weight="bold" text-anchor="middle">Buy</text>
             <rect x="28" y="252" width="134" height="34" rx="17" fill="#c8a96e"/>
-            <text x="95" y="273" fill="#0f0505" font-size="10" font-weight="bold" text-anchor="middle">Add to Cart</text>
+            <text x="95" y="273" fill="#0f0505" font-size="10" font-weight="bold" text-anchor="middle">Borrow Now</text>
           </svg>
         </div>
         <div class="cv-ov"></div>
@@ -591,9 +612,9 @@ nav.scrolled{padding:16px 60px;background:rgba(240,237,230,.94);backdrop-filter:
         <div class="cv-hover"><div class="cvh-t">SHRED APP</div><div class="cvh-a">View case study <svg viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div></div>
       </div>
       <div class="case-info">
-        <div class="ci-tags"><span class="ci-tag">UX CASE STUDY</span><span class="ci-tag">E-COMMERCE</span><span class="ci-tag">MOBILE</span></div>
-        <div class="ci-title">SHRED — E-COMMERCE APP</div>
-        <p class="ci-desc">Full UX case study for a streetwear e-commerce app — from pain-point discovery through competitor analysis to a prototype that reduced checkout drop-off.</p>
+        <div class="ci-tags"><span class="ci-tag">UX CASE STUDY</span><span class="ci-tag">MARKETPLACE</span><span class="ci-tag">MOBILE</span></div>
+        <div class="ci-title">SHRED — CAMPUS MARKETPLACE</div>
+        <p class="ci-desc">Platform designed to make it easy for students to find, borrow, lend, and sell things within their university or college community.</p>
         <div class="ci-foot">
           <div class="ci-meta">Figma · Maze · Miro &nbsp;|&nbsp; UX Designer (Solo)</div>
           <span class="ci-lk" onclick="openPro('shred');event.stopPropagation()">Case study <svg viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
@@ -939,7 +960,7 @@ function copyEmail(){navigator.clipboard.writeText('vigneshwaraniyyappan@gmail.c
 
 /* PROJECT DATA */
 const PD={
-  shred:{title:'SHRED',sub:'E-COMMERCE APP',type:'UX Case Study · E-Commerce · Mobile',year:'2024',tools:'Figma · Maze · Miro',role:'UX Designer (Solo)',dur:'6 weeks',clr:'cv-shred',ext:'https://vigneshwaraniyyappan-dev.github.io/Vigneshwaran/shred-ux-case-study.html',extL:'View Full Case Study ↗',hl:[{n:'42%',l:'Checkout drop-off reduced'},{n:'68%',l:'Task completion rate'},{n:'12',l:'User interviews'},{n:'3',l:'Iterations'}],secs:[{l:'Problem',h:'The Challenge',p:'Streetwear shoppers were abandoning carts at an alarming rate. Poor product discovery, confusing checkout flow, and lack of social proof at critical decision points were costing the business.'},{l:'Research',h:'User Research & Discovery',p:'Conducted 12 user interviews with streetwear enthusiasts aged 18–28. Ran competitor analysis across 6 major platforms. Key insight: users wanted curated drops, size transparency, and one-tap checkout.'},{l:'Design',h:'Design & Iteration',p:'Designed 3 rounds of prototypes tested with Maze. Key decisions: sticky "Add to Cart" CTA, persistent size guide, social proof module (who else is viewing), and a saved-addresses checkout flow.'},{l:'Outcome',h:'Results & Impact',p:'Prototype testing showed a 42% reduction in checkout abandonment and a 68% task completion rate (up from 31%). The design system built is reusable across future e-commerce projects.'}]},
+  shred:{title:'SHRED',sub:'CAMPUS MARKETPLACE',type:'UX Case Study · Student Marketplace · Mobile',year:'2024',tools:'Figma · Maze · Miro',role:'UX Designer (Solo)',dur:'6 weeks',clr:'cv-shred',ext:'https://vigneshwaraniyyappan-dev.github.io/Vigneshwaran/shred-ux-case-study.html',extL:'View Full Case Study ↗',hl:[{n:'42%',l:'Checkout drop-off reduced'},{n:'68%',l:'Task completion rate'},{n:'12',l:'User interviews'},{n:'3',l:'Iterations'}],secs:[{l:'Overview',h:'Project Overview',p:'Platform designed to make it easy for students to find, borrow, lend, and sell things within their university or college community.'},{l:'Research',h:'User Research & Discovery',p:'Conducted 12 user interviews with streetwear enthusiasts aged 18–28. Ran competitor analysis across 6 major platforms. Key insight: users wanted curated drops, size transparency, and one-tap checkout.'},{l:'Design',h:'Design & Iteration',p:'Designed 3 rounds of prototypes tested with Maze. Key decisions: sticky "Add to Cart" CTA, persistent size guide, social proof module (who else is viewing), and a saved-addresses checkout flow.'},{l:'Outcome',h:'Results & Impact',p:'Prototype testing showed a 42% reduction in checkout abandonment and a 68% task completion rate (up from 31%). The design system built is reusable across future e-commerce projects.'}]},
   driveway:{title:'DRIVEWAY',sub:'GOODS DELIVERY APP',type:'UI Design · Delivery App · Mobile',year:'2023',tools:'Figma',role:'UI Designer (Solo)',dur:'4 weeks',clr:'cv-driveway',ext:'https://www.behance.net/gallery/188200545/Driveway-Goods-Delivery-App',extL:'View on Behance ↗',hl:[{n:'8',l:'Key screens designed'},{n:'1',l:'Design system'},{n:'4.8★',l:'Client satisfaction'},{n:'2',l:'Review rounds'}],secs:[{l:'Overview',h:'Project Overview',p:'Driveway needed a complete UI overhaul for their goods delivery app. The brief: modern, trustworthy, and fast — an app that instils confidence from first open to doorstep delivery.'},{l:'Direction',h:'Visual Design Direction',p:'Chose a dark blue palette evoking reliability and night-time delivery. The tracking map is the hero of the experience — minimal chrome, maximum real estate for the map view.'},{l:'UX Flow',h:'Onboarding & Order Flow',p:'Designed a 3-step onboarding focused on address setup. Order flow reduced to 4 taps from home screen to order placed. Status feedback uses progressive disclosure.'},{l:'Delivery',h:'Final Deliverables',p:'Final: 8 high-fidelity screens with a complete design system. Published on Behance to wide positive feedback from the design community.'}]},
   fitness:{title:'FITNESS',sub:'TRACKER APP',type:'UI/UX · Health & Fitness · Mobile',year:'2024',tools:'Figma · Adobe XD',role:'UI/UX Designer',dur:'5 weeks',clr:'cv-fitness',ext:null,extL:'Request Access →',hl:[{n:'12',l:'Screens designed'},{n:'3',l:'User flows'},{n:'85%',l:'Habit retention target'},{n:'∞',l:'Streak days'}],secs:[{l:'Goal',h:'Habit Building at the Core',p:'Most fitness apps overwhelm users. The goal: radical simplicity — one daily action, clearly tracked, with a streak system that makes consistency addictive.'},{l:'Design',h:'Minimalist Visual System',p:'Deep forest green on near-black. A ring progress indicator as the hero element. Typography-first — numbers are large, labels are whispers. Hierarchy guides you to one action.'},{l:'Features',h:'Core Feature Set',p:'Home dashboard with daily goal + streak counter. Workout logger with 6 exercise categories. Weekly summary chart. Achievement badges. All designed for one-handed, thumb-friendly use.'},{l:'Status',h:'Project Status',p:'Currently in prototype stage. Contact me to request access to the Figma prototype for a full interactive walkthrough of all 12 screens.'}]},
   zeroharam:{title:'ZEROHARAM',sub:'CRO & UX RESEARCH',type:'CRO · UX Research · Figma',year:'2026',tools:'Figma · UX Research',role:'UX Research / Designer',dur:'Research project',clr:'cv-research',ext:'https://www.figma.com/board/EnqAbtrmxOPC53KtxnKrUB/zeroharam-research?node-id=0-1&t=j8Zw38vMYydCFa5K-1',extL:'View CRO UX Research ↗',hl:[{n:'CRO',l:'Research focus'},{n:'UX',l:'Experience focus'},{n:'FIGMA',l:'Research board'},{n:'LIVE',l:'Project resource'}],secs:[{l:'Focus',h:'CRO & UX Research',p:'A research-led project focused on understanding user behaviour, identifying conversion friction, and turning findings into practical UX improvements.'},{l:'Research',h:'Evidence Before Interface',p:'The research board documents the UX/CRO investigation and provides a central place to review findings, observations, and design opportunities.'},{l:'Direction',h:'From Insight to Action',p:'The goal is to connect user evidence with clearer journeys, stronger information hierarchy, and more effective conversion-focused experiences.'},{l:'Resource',h:'Explore the Research Board',p:'The complete CRO UX research resource is available in the linked Figma board for a deeper look at the project work.'}]},
@@ -947,35 +968,71 @@ const PD={
   hrm:{title:'HRM',sub:'ANALYTICS DASHBOARD',type:'Dashboard · Analytics · Data Viz',year:'2024',tools:'Figma',role:'UI/UX Designer',dur:'8 weeks',clr:'cv-hrm',ext:'https://www.figma.com/proto/xOJnFZ06loC6yR0GNx4OXN/HRM?node-id=75-1271&p=f&t=jb84zocmnwCjhBfU-1&scaling=scale-down-width&content-scaling=fixed&page-id=52%3A2&starting-point-node-id=75%3A1271',extL:'View Figma Prototype ↗',hl:[{n:'6',l:'Dashboard modules'},{n:'248',l:'Employees tracked'},{n:'15+',l:'Chart types'},{n:'1',l:'Figma prototype'}],secs:[{l:'Brief',h:'The HRM Challenge',p:'HR teams were drowning in spreadsheets. The brief: build a single dashboard that surfaces all critical workforce data — attendance, performance, recruitment — in one dark, scannable interface.'},{l:'Data Viz',h:'Visualisation Strategy',p:'Each module uses the most appropriate chart type: heatmaps for attendance (pattern detection), bar charts for department performance (comparison), funnels for recruitment. No chart chosen arbitrarily.'},{l:'Design',h:'Visual Design System',p:'Dark navy base with strategic colour coding: green for positive metrics, amber for warnings, red for critical. High data density but clear hierarchy — KPI cards first, detail charts on demand.'},{l:'Outcome',h:'Prototype & Handoff',p:'Delivered as a full interactive Figma prototype with 6 dashboard modules and a component library of 40+ chart and data components.'}]}
 };
 
-function openPro(k){
-  const d=PD[k];
+const goContact=`closePro();setTimeout(()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}),300)`;
+const SITE_TITLE=document.title;
+
+function renderPro(k){
+  const d=PD[k]; if(!d) return;
+  const keys=Object.keys(PD), i=keys.indexOf(k);
+  const pv=keys[(i-1+keys.length)%keys.length], nx=keys[(i+1)%keys.length];
+  const b=d.secs[0];
   const hl=d.hl.map(h=>`<div class="ph-i"><div class="ph-n">${h.n}</div><div class="ph-l">${h.l}</div></div>`).join('');
   const secs=d.secs.map(s=>`<div class="po-sec"><div class="po-sec-l">${s.l}</div><div class="po-sec-c"><h3>${s.h}</h3><p>${s.p}</p></div></div>`).join('');
-  const extBtn=d.ext?`<a class="btn-d" href="${d.ext}" target="_blank" rel="noopener noreferrer">${d.extL}</a>`:`<a class="btn-o" href="#contact" onclick="closePro();setTimeout(()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}),300)">${d.extL}</a>`;
+  const extBtn=d.ext
+    ?`<a class="btn-d" href="${d.ext}" target="_blank" rel="noopener noreferrer">${d.extL}</a>`
+    :`<a class="btn-d" href="mailto:vigneshwaraniyyappan@gmail.com?subject=${encodeURIComponent(d.title+' prototype access')}">${d.extL}</a>`;
   document.getElementById('poCnt').innerHTML=`
     <div class="po-hero-wrap">
+      <div class="po-eyebrow">${d.type}</div>
       <div class="po-hero-grid">
         <div><h1 class="po-title">${d.title}<br><span>${d.sub}</span></h1></div>
         <div>
-          <p class="po-desc">${d.secs[0].p}</p>
+          <p class="po-desc">${b.p}</p>
           <div class="po-mg"><div class="pm-i"><label>Role</label><span>${d.role}</span></div><div class="pm-i"><label>Year</label><span>${d.year}</span></div><div class="pm-i"><label>Tools</label><span>${d.tools}</span></div><div class="pm-i"><label>Duration</label><span>${d.dur}</span></div></div>
-          <div style="display:flex;gap:14px;flex-wrap:wrap">${extBtn}<a class="btn-o" href="#contact" onclick="closePro();setTimeout(()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}),300)">Discuss Project</a></div>
+          <div class="po-btns">${extBtn}<a class="btn-o" href="#contact" onclick="${goContact}">Discuss Project</a></div>
         </div>
       </div>
-      <div class="po-vis ${d.clr}"><span style="font-family:'Bebas Neue',sans-serif;font-size:clamp(5rem,12vw,11rem);color:rgba(255,255,255,0.05);user-select:none">${d.title}</span></div>
+      <div class="po-vis ${d.clr}"><span>${d.title}</span></div>
     </div>
     <div class="po-body">
       <div class="po-hl">${hl}</div>
       ${secs}
-      <div style="padding:60px 0;text-align:center;border-top:1px solid var(--border)">
-        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,6rem);margin-bottom:14px;line-height:.9">INTERESTED IN <span style="color:var(--orange)">WORKING TOGETHER?</span></h2>
-        <p style="color:var(--muted);margin-bottom:28px;font-size:.88rem">I'm available for new projects right now.</p>
-        <a class="btn-d" href="#contact" onclick="closePro();setTimeout(()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}),300)">Get in touch →</a>
-      </div>
+    </div>
+    <section class="po-cta">
+      <h2>INTERESTED IN <span>WORKING TOGETHER?</span></h2>
+      <p>I'm available for new projects right now.</p>
+      <a class="btn-d" href="#contact" onclick="${goContact}">Get in touch →</a>
+    </section>
+    <div class="po-pn" role="navigation" aria-label="More projects">
+      <button onclick="openPro('${pv}')"><small>← Previous project</small><strong>${PD[pv].title}</strong></button>
+      <button onclick="openPro('${nx}')"><small>Next project →</small><strong>${PD[nx].title}</strong></button>
     </div>`;
+  document.title=`${d.title} — ${d.sub} | Vigneshwaran Iyyappan`;
   const ov=document.getElementById('po');ov.classList.add('open');ov.scrollTop=0;document.body.style.overflow='hidden';
 }
-function closePro(){document.getElementById('po').classList.remove('open');document.body.style.overflow=''}
+function openPro(k){
+  if(!PD[k]) return;
+  if(location.hash!=='#project-'+k) history.pushState(null,'','#project-'+k);
+  renderPro(k);
+}
+function hidePro(){
+  if(!document.getElementById('po').classList.contains('open')) return;
+  document.getElementById('po').classList.remove('open');
+  document.body.style.overflow='';
+  document.title=SITE_TITLE;
+}
+function closePro(){
+  hidePro();
+  if(location.hash.indexOf('#project-')===0) history.replaceState(null,'',location.pathname+location.search);
+}
+/* Shareable links: index.html#project-hrm opens that project directly */
+function syncPro(){
+  const m=location.hash.match(/^#project-(\w+)$/);
+  if(m&&PD[m[1]]) renderPro(m[1]); else hidePro();
+}
+window.addEventListener('popstate',syncPro);
+window.addEventListener('hashchange',syncPro);
+if(location.hash.indexOf('#project-')===0) syncPro();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePro()});
 </script>
 </body>
